@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Precision Planting — Переобладнання сівалок</title>
+  <meta name="description" content="Переобладнання сівалок під Precision Planting." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;padding:40px;background:#f7faf7;color:#0f2017}
+    h1{margin:0 0 16px}
+    .row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+    picture, img{width:100%;height:auto;display:block;border-radius:12px}
+    small{color:#647b6d}
+  </style>
+</head>
+<body>
+  <h1>Тестова версія сайту Precision Planting (оптимізовані зображення)</h1>
+  <div class="row">
+    <figure>
+      <picture>
+        <source type="image/webp" srcset="img/action-800.webp 800w, img/action-1600.webp 1600w" sizes="(max-width: 600px) 100vw, 33vw">
+        <img src="img/action.jpg" alt="Сівалка Precision Planting" loading="lazy" decoding="async" width="1600">
+      </picture>
+      <small>action → webp 800/1600</small>
+    </figure>
+    <figure>
+      <picture>
+        <source type="image/webp" srcset="img/closeup-600.webp 600w, img/closeup-1200.webp 1200w" sizes="(max-width: 600px) 100vw, 33vw">
+        <img src="img/closeup.jpg" alt="Модулі Precision Planting" loading="lazy" decoding="async" width="1200">
+      </picture>
+      <small>closeup → webp 600/1200</small>
+    </figure>
+    <figure>
+      <picture>
+        <source type="image/webp" srcset="img/field-800.webp 800w, img/field-1600.webp 1600w" sizes="(max-width: 600px) 100vw, 33vw">
+        <img src="img/field.jpg" alt="В роботі на полі" loading="lazy" decoding="async" width="1600">
+      </picture>
+      <small>field → webp 800/1600</small>
+    </figure>
+  </div>
+</body>
+</html>
